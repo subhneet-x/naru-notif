@@ -1,0 +1,13 @@
+name = "naru-notif"
+main = "src/workers/poller.ts"
+compatibility_date = "2024-09-01"
+
+# Set a reasonable default; you can adjust later (e.g., every 2 minutes)
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[kv_namespaces]]
+binding = "STATE"
+# Run `npx wrangler kv namespace create naru-notif-state` to get an id and add it here for production
+# id = "REPLACE_WITH_PROD_NAMESPACE_ID"
+# preview_id = "REPLACE_WITH_DEV_NAMESPACE_ID" 
